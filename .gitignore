@@ -1,0 +1,29 @@
+# ACE-Step repo (11GB, cloned by setup.sh)
+ACE-Step-1.5/
+
+# Runtime directories
+output/
+ace_temp/
+logs/
+
+# Generated audio
+*.mp3
+*.wav
+
+# Binary / large files
+output.zip
+prd.pages
+
+# Old scripts (not part of music-factory)
+generate_bgm.py
+generate_vocal.py
+generate_vocal_ace.py
+generate_all.sh
+tracks.json
+tracks_vocal.json
+bgm_catalog.csv
+
+# OS / IDE
+.DS_Store
+__pycache__/
+.claude/
